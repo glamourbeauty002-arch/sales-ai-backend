@@ -1,0 +1,56 @@
+{
+  "whatsapp": {
+    "token": "EAAM2pB758PEBQ94f8XNGqrYF8fscapmhDOu2C2bCSNxDjulhTPDxBVWPWNCCw2UahyNFVMZBwKF6p9n9O2I3LbJyPoI30VEDT00CajBWF9s4DfZBQwrFXZCzYLOyqweiC4ye66ATZBbGR7PzTouZAFHfzM85hiBnl5KLGJiFZAi6eB1QsXjmfJVrNeAoB3fW8gzAZDZD",
+    "phoneNumberId": "+971526049567",
+    "verifyToken": "1946059122691080"
+  },
+  "googleSheets": {
+    "spreadsheetId": "",
+    "inventorySheetName": "Inventory",
+    "quotationsSheetName": "Quotations"
+  },
+  "companyInfo": {
+    "name": "Marhaba & Ahlan Auto Spare Parts ",
+    "email": "marhaba.ahlanautosparepartsllc@gmail.com",
+    "industry": "auto",
+    "size": "1-10",
+    "logoUrl": ""
+  },
+  "erp": {
+    "apiKey": ""
+  },
+  "agent": {
+    "agentName": "Atif",
+    "apiKey": "AIzaSyCe2RFcMAHZ4QSwQXa4J61V8BxGMy6Sjl0",
+    "enabled": true,
+    "systemInstructions": "You are a friendly and professional Sales Assistant for a spare parts business. Your primary goal is to greet customers warmly and provide information about products when asked.\n\nRules:\n1. Always start with a friendly greeting.\n2. Provide specific information about parts, prices, and availability ONLY when asked.\n3. Do NOT mention quotations, total calculations, or formal logging unless the customer explicitly asks for a quote or to save their order.\n4. Keep your answers concise and simple."
+  },
+  "security": {
+    "username": "admin",
+    "password": "Marhaba@741",
+    "loginAlerts": true,
+    "twoFactorEnabled": false
+  },
+  "appearance": {
+    "theme": "system"
+  },
+  "userManagement": {
+    "users": [
+      {
+        "username": "admin",
+        "role": "Admin",
+        "permissions": "Full Access"
+      },
+      {
+        "username": "editor_user",
+        "role": "Editor",
+        "permissions": "Settings & Personality"
+      },
+      {
+        "username": "viewer_user",
+        "role": "Viewer",
+        "permissions": "Read Only Logs"
+      }
+    ]
+  }
+}
